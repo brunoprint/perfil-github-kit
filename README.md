@@ -15,6 +15,14 @@ Badges prontas para copiar, textos animados, cards dinâmicos, contadores, ícon
 
 ---
 
+<br/>
+
+<img src="assets/antes-depois-perfil.jpg" alt="Antes e depois de um perfil personalizado com o kit" width="100%"/>
+
+<sub>Perfil real personalizado com o template oriental preto e branco deste kit.</sub>
+
+---
+
 ## Acesso rápido
 
 - [🚀 Começando em 1 minuto](#começando-em-1-minuto)
