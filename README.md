@@ -504,9 +504,6 @@ Feche uma issue ou pull request em até **5 minutos** depois de abrir.
 1. Num repositório seu, vá em **Issues → New issue**, crie qualquer issue.
 2. Feche a issue imediatamente (**Close issue**).
 
-#### ❤️ Heart On Your Sleeve
-Reaja com ❤️ a qualquer issue, pull request ou comentário (pode ser num repositório seu).
-
 #### 🎲 YOLO
 Faça merge de um pull request **sem nenhuma revisão**.
 1. Crie uma branch nova, faça uma alteração qualquer (ex.: editar um arquivo pelo site).
@@ -525,47 +522,43 @@ Co-authored-by: Nome da Pessoa <email@exemplo.com>
 
 Depois abra o PR e faça o merge.
 
-#### 🧑‍💻 Developer Program Member
-Cadastre-se gratuitamente no [GitHub Developer Program](https://github.com/developer) e crie um app OAuth ou GitHub App qualquer nas configurações da conta.
-
 ### As que dependem de outras pessoas
 
 #### 🧠 Galaxy Brain
 Respostas aceitas em **Discussions**: 2 (nível 1), 8 (x2), 16 (x3), 32 (x4).
 Responda perguntas em repositórios que usam a aba Discussions; quem abriu a discussão precisa marcar sua resposta como a correta.
 
-#### 🧙 Open Sourcerer
-Pull requests mergeados em repositórios **públicos de outras pessoas**: 1 (nível 1), 10 (x2), 24 (x3), 48 (x4).
-Correções de documentação e tradução são a porta de entrada mais fácil.
-
 #### ⭐ Starstruck
 Um repositório seu com muitas estrelas: **16** (nível 1), 128 (x2), 512 (x3), 4096 (x4).
 É a mais difícil das gratuitas — depende de criar algo que outras pessoas queiram guardar.
 
-#### 🛡️ Security Advisory Credit
-Ser creditado num aviso de segurança por reportar uma vulnerabilidade em um repositório. Avançado e raro.
+#### ✨ Finishing Touch
+Pull request mergeado que melhorou a qualidade da UI do próprio GitHub: 1 (nível 1), 4 (x2), 16 (x3), 32 (x4).
+É a mais rara das atuais — na prática, vem de contribuições em projetos de design system/UI ligados ao GitHub.
 
 ### As pagas
 
 #### 💖 Public Sponsor
 Patrocine alguém no [GitHub Sponsors](https://github.com/sponsors), nem que seja US$ 1/mês, com patrocínio público.
 
-#### 👑 GitHub Pro
-Assine o plano GitHub Pro.
 
-### As aposentadas (não dá mais)
+### As que não dá mais (aposentadas ou desativadas)
 
 - ❄️ **Arctic Code Vault Contributor** — código em repositório público em 2020, quando o GitHub congelou tudo num cofre no Ártico.
 - 🚀 **Mars 2020 Contributor** — contribuiu em repositório usado no helicóptero Ingenuity, da NASA.
+- ❤️ **Heart On Your Sleeve** — reagir com ❤️ a algo no GitHub. Existe no sistema, mas está desativada/em teste e não é liberada para perfis.
+- 🧙 **Open Sourcerer** — PRs mergeados em repositórios públicos de outras pessoas. Também desativada/em teste.
+
+> Developer Program Member, GitHub Pro e Security Advisory Credit aparecem na lateral do perfil, mas são selos da seção **Highlights**, não Achievements.
 
 ### Dicas
 
 - Várias achievements têm **níveis**: ao passar da meta, o selo ganha um x2, x3 ou x4 do lado.
 - Os selos podem levar algumas horas para aparecer no perfil depois da ação.
 - Dá para esconder as achievements em **Settings → Public profile**, se preferir um perfil limpo.
-- Pacote realista para começar hoje, sem gastar nada: Quickdraw + Heart On Your Sleeve + YOLO + Pull Shark + Pair Extraordinaire + Developer Program Member = **6 selos**.
+- Pacote realista para começar hoje, sem gastar nada: Quickdraw + YOLO + Pull Shark + Pair Extraordinaire = **4 selos**.
 
-[⬆ Voltar ao acesso rápido](#-acesso-rápido)
+[⬆ Voltar ao acesso rápido](#acesso-rápido)
 
 ---
 
