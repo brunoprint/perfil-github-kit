@@ -17,11 +17,12 @@ Template de perfil em preto e branco com inspiração oriental: banner, badges m
 
 <br/>
 
-<img src="https://img.shields.io/github/stars/SEU_USUARIO?style=flat-square&logo=github&label=ESTRELAS&color=000000&labelColor=000000" alt="Stars"/>
+<img src="https://img.shields.io/github/stars/SEU\_USUARIO?style=flat-square&logo=github&label=ESTRELAS&color=000000&labelColor=000000" alt="Stars"/>
 &nbsp;
-<img src="https://img.shields.io/github/followers/SEU_USUARIO?style=flat-square&logo=github&label=SEGUIDORES&color=000000&labelColor=000000" alt="Followers"/>
+<img src="https://img.shields.io/github/followers/SEU\_USUARIO?style=flat-square&logo=github&label=SEGUIDORES&color=000000&labelColor=000000" alt="Followers"/>
 &nbsp;
-<img src="https://img.shields.io/badge/ITAPIRA%2C%20SP-BRASIL-000000?style=flat-square&logo=googlemaps&logoColor=white" alt="Itapira, SP — Brasil"/>
+
+<img src="https://img.shields.io/badge/SUA%20CIDADE%2C%20UF-BRASIL-000000?style=flat-square&logo=googlemaps&logoColor=white" alt="Sua cidade, UF — Brasil"/>
 
 </div>
 
@@ -29,13 +30,13 @@ Template de perfil em preto e branco com inspiração oriental: banner, badges m
 
 <h2 align="center">Sobre mim</h2>
 
-<img align="left" src="assets/sobre.png" alt="Carpa koi em nanquim preto e branco" width="260"/>
+<img align="left" src="assets/sobre.png" alt="Carpa koi em nanquim preto e branco" width="200"/>
 
-### Olá, eu sou o Bruno!
+### Olá, eu sou o Seu Nome!
 
-Sou **Bruno Gabriel Ribeiro dos Santos**, estudante de **Desenvolvimento de Software Multiplataforma (DSM)** na **Fatec Itapira** desde 2026, com uma obsessão nada saudável por temas dark minimalistas. De dia, estudo modelagem de dados, SQL, BPMN, UML e C. De noite, construo aplicações web full-stack com **PHP + MySQL** — sistemas de gestão para empresas reais, do levantamento de requisitos com o cliente até a entrega. Quando não estou codando, estou imprimindo peças em 3D, desenhando pixel art ou platinando algum soulslike.
+Sou **Seu Nome Completo**, estudante de **Seu Curso** na **Sua Faculdade** desde 2026, com uma obsessão nada saudável por temas dark minimalistas. De dia, estudo suas matérias principais. De noite, construo aplicações web full-stack com **PHP + MySQL** — sistemas de gestão para empresas reais, do levantamento de requisitos com o cliente até a entrega. Quando não estou codando, estou com meus hobbies favoritos.
 
-- 🎓 **Formação:** DSM — Fatec Itapira (Centro Paula Souza)
+- 🎓 **Formação:** Seu curso — Sua faculdade
 - 💻 **Foco:** desenvolvimento web full-stack · PHP · MySQL · JavaScript
 - 🌐 **Idiomas:** Português (PT-BR) · Inglês
 - 🤝 **Soft skills:** trabalho em equipe · apresentações · comunicação · documentação · resolução de problemas
@@ -48,19 +49,18 @@ Sou **Bruno Gabriel Ribeiro dos Santos**, estudante de **Desenvolvimento de Soft
 
 <img align="right" src="assets/projetos.png" alt="Bonsai de pinheiro em nanquim preto e branco" width="220"/>
 
-
-<a href="https://github.com/AlexWilliam18/SGCB"><img src="https://img.shields.io/badge/SGCB-000000?style=for-the-badge&logo=github&logoColor=white" alt="SGCB"/></a>
-&nbsp; Sistema de gerenciamento de locação de contêineres e equipamentos da **Casas Barretto** — Projeto Integrador do 2º semestre, feito em equipe a partir de visitas e entrevistas com a empresa. `HTML · CSS · JavaScript · PHP · MySQL`
-
-<br/><br/>
-
-<a href="https://github.com/SEU_USUARIO/GoraGO"><img src="https://img.shields.io/badge/GORAGO-000000?style=for-the-badge&logo=github&logoColor=white" alt="GoraGo"/></a>
-&nbsp; Plataforma de vagas de estágio e emprego — Projeto Integrador do 1º semestre. `HTML · CSS · JavaScript`
+<a href="https://github.com/SEU\_USUARIO/projeto-1"><img src="https://img.shields.io/badge/PROJETO%201-000000?style=for-the-badge&logo=github&logoColor=white" alt="Projeto 1"/></a>
+&nbsp; Descrição curta do seu projeto principal: o que ele faz, para quem e em que contexto foi feito. `HTML · CSS · JavaScript · PHP · MySQL`
 
 <br/><br/>
 
-<a href="https://github.com/SEU_USUARIO/p2-dw1"><img src="https://img.shields.io/badge/VOLTA%20AO%20MUNDO%3A%20CHILE-000000?style=for-the-badge&logo=github&logoColor=white" alt="Volta ao Mundo: Chile"/></a>
-&nbsp; Página web criada para testar capacidade de codificação e criatividade. `HTML · CSS`
+<a href="https://github.com/SEU\_USUARIO/projeto-2"><img src="https://img.shields.io/badge/PROJETO%202-000000?style=for-the-badge&logo=github&logoColor=white" alt="Projeto 2"/></a>
+&nbsp; Descrição curta do segundo projeto em destaque. `HTML · CSS · JavaScript`
+
+<br/><br/>
+
+<a href="https://github.com/SEU\_USUARIO/projeto-3"><img src="https://img.shields.io/badge/PROJETO%203-000000?style=for-the-badge&logo=github&logoColor=white" alt="Projeto 3"/></a>
+&nbsp; Descrição curta do terceiro projeto em destaque. `HTML · CSS`
 
 <br clear="right"/>
 
@@ -119,11 +119,11 @@ Sou **Bruno Gabriel Ribeiro dos Santos**, estudante de **Desenvolvimento de Soft
 
 <div align="center">
 
-<a href="https://github.com/SEU_USUARIO"><img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://github.com/SEU\_USUARIO"><img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 &nbsp;
-<a href="https://br.linkedin.com/in/bruno-gabriel-ribeiro-dos-santos-690031375"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/SEU\_USUARIO"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 &nbsp;
-<a href="mailto:brunogabrielribeirodossantos@gmail.com"><img src="https://img.shields.io/badge/GMAIL-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
+<a href="mailto:seu-email@exemplo.com"><img src="https://img.shields.io/badge/GMAIL-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
 
 </div>
 
@@ -137,12 +137,12 @@ Sou **Bruno Gabriel Ribeiro dos Santos**, estudante de **Desenvolvimento de Soft
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&icon_color=ffffff&text_color=c9d1d9&ring_color=ffffff" alt="Estatísticas do GitHub de SEU_USUARIO" height="165"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=SEU_USUARIO&hide_border=true&background=0d1117&stroke=30363d&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="Sequência de contribuições de SEU_USUARIO" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=SEU\_USUARIO&show\_icons=true&hide\_border=true&bg\_color=0d1117&title\_color=ffffff&icon\_color=ffffff&text\_color=c9d1d9&ring\_color=ffffff" alt="Estatísticas do GitHub de SEU\_USUARIO" height="165"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=SEU\_USUARIO&hide\_border=true&background=0d1117&stroke=30363d&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="Sequência de contribuições de SEU\_USUARIO" height="165"/>
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SEU_USUARIO&theme=github-dark&hide_border=true&bg_color=0d1117&color=ffffff&line=ffffff&point=ffffff&area=true&area_color=30363d&title_color=ffffff&custom_title=Contribui%C3%A7%C3%B5es%20nos%20%C3%BAltimos%2031%20dias" alt="Gráfico de contribuições de SEU_USUARIO" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=SEU\_USUARIO&theme=github-dark&hide\_border=true&bg\_color=0d1117&color=ffffff&line=ffffff&point=ffffff&area=true&area\_color=30363d&title\_color=ffffff&custom\_title=Contribui%C3%A7%C3%B5es%20nos%20%C3%BAltimos%2031%20dias" alt="Gráfico de contribuições de SEU\_USUARIO" width="100%"/>
 
 <sub>Eixo vertical: número de contribuições por dia · Eixo horizontal: dias do período</sub>
 
