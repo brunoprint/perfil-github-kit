@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🎨 Perfil GitHub Kit
+# Perfil GitHub Kit
 
 **Tudo para personalizar seu perfil do GitHub em um só lugar — em português.**
 
@@ -205,7 +205,7 @@ https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=w
 | <img src="https://img.shields.io/badge/Roblox-000000?style=for-the-badge&logo=roblox&logoColor=white" alt="Roblox"/> | `<img src="https://img.shields.io/badge/Roblox-000000?style=for-the-badge&logo=roblox&logoColor=white" alt="Roblox"/>` |
 | <img src="https://img.shields.io/badge/Minecraft-62B47A?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft"/> | `<img src="https://img.shields.io/badge/Minecraft-62B47A?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft"/>` |
 
-[⬆ Voltar ao acesso rápido](#-acesso-rápido)
+[⬆ Voltar ao acesso rápido](#acesso-rápido)
 
 ---
 
@@ -326,7 +326,7 @@ Cole o código logo abaixo do banner ou do seu nome, dentro de `<div align="cent
 | `multiline` | Mostra as frases empilhadas em vez de trocar | `multiline=true` |
 | `letterSpacing` | Espaçamento entre letras | `letterSpacing=2px` |
 
-[⬆ Voltar ao acesso rápido](#-acesso-rápido)
+[⬆ Voltar ao acesso rápido](#acesso-rápido)
 
 ---
 
@@ -391,7 +391,7 @@ Cards que puxam dados reais da sua conta e se atualizam sozinhos. Troque `SEU_US
 
 Cole os códigos dentro de `<div align="center"> ... </div>` para centralizar. Estatísticas + linguagens ou estatísticas + streak lado a lado, com a mesma `height`, é o arranjo mais usado.
 
-[⬆ Voltar ao acesso rápido](#-acesso-rápido)
+[⬆ Voltar ao acesso rápido](#acesso-rápido)
 
 ---
 
@@ -445,7 +445,7 @@ O lugar mais comum é logo abaixo do banner, centralizado junto das badges de es
 </div>
 ```
 
-[⬆ Voltar ao acesso rápido](#-acesso-rápido)
+[⬆ Voltar ao acesso rápido](#acesso-rápido)
 
 ---
 
@@ -489,7 +489,7 @@ A lista completa fica no repositório [tandpfun/skill-icons](https://github.com/
 
 Cole o código na seção de tecnologias do README, centralizado ou alinhado à esquerda. Funciona bem como substituto da fileira de badges, ou combinado: badges para as principais, grade de ícones para o restante.
 
-[⬆ Voltar ao acesso rápido](#-acesso-rápido)
+[⬆ Voltar ao acesso rápido](#acesso-rápido)
 
 ---
 
@@ -716,7 +716,7 @@ Sou **Seu Nome Completo**, estudante de **Seu Curso** na **Sua Faculdade** desde
 
 </details>
 
-[⬆ Voltar ao acesso rápido](#-acesso-rápido)
+[⬆ Voltar ao acesso rápido](#acesso-rápido)
 
 ---
 
@@ -788,7 +788,7 @@ Conteúdo escondido aqui.
 - [ ] Conferi o perfil em modo claro e escuro
 - [ ] Conferi no celular (layout flutuante pode apertar em tela pequena)
 
-[⬆ Voltar ao acesso rápido](#-acesso-rápido)
+[⬆ Voltar ao acesso rápido](#acesso-rápido)
 
 ---
 
