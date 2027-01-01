@@ -15,22 +15,21 @@ Badges prontas para copiar, textos animados, cards dinâmicos, contadores, ícon
 
 ---
 
-## ⚡ Acesso rápido
+## Acesso rápido
 
-- [🚀 Começando em 1 minuto](#-começando-em-1-minuto)
-- [🏷️ Badges](#-badges)
-- [⌨️ Textos animados](#-textos-animados)
-- [📊 Cards dinâmicos](#-cards-dinâmicos)
-- [👁️ Contadores](#-contadores)
-- [🧩 Ícones de skills](#-ícones-de-skills)
-- [🏆 Achievements](#-achievements)
-- [🖼️ Template oriental preto e branco](#-template-oriental-preto-e-branco)
-- [🧭 Guia: como colocar tudo no perfil](#-guia-como-colocar-tudo-no-perfil)
-- [🤝 Contribuindo](#-contribuindo)
-
+- [🚀 Começando em 1 minuto](#começando-em-1-minuto)
+- [🏷️ Badges](#badges)
+- [⌨️ Textos animados](#textos-animados)
+- [📊 Cards dinâmicos](#cards-dinâmicos)
+- [👁️ Contadores](#contadores)
+- [🧩 Ícones de skills](#ícones-de-skills)
+- [🏆 Achievements](#achievements)
+- [🖼️ Template oriental preto e branco](#template-oriental-preto-e-branco)
+- [🧭 Guia: como colocar tudo no perfil](#guia-como-colocar-tudo-no-perfil)
+- [🤝 Contribuindo](#contribuindo)
 ---
 
-## 🚀 Começando em 1 minuto
+## Começando em 1 minuto
 
 1. Crie um repositório público com o **mesmo nome do seu usuário** (ex.: `brunoprint/brunoprint`) e marque **Add a README file**. É esse README que aparece no seu perfil.
 2. Navegue até a seção que você quer nesta página e copie o código.
@@ -39,7 +38,7 @@ Badges prontas para copiar, textos animados, cards dinâmicos, contadores, ícon
 
 ---
 
-## 🏷️ Badges
+## Badges
 
 Coleção de badges prontas para copiar e colar no README do seu perfil, organizadas por categoria.
 
@@ -202,7 +201,7 @@ https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=w
 
 ---
 
-## ⌨️ Textos animados
+## Textos animados
 
 Efeito de máquina de escrever no topo do perfil, gerado pelo [readme-typing-svg](https://github.com/DenverCoder1/readme-typing-svg). Cada frase é separada por `;` no parâmetro `lines`, e espaço vira `+`.
 
@@ -323,7 +322,7 @@ Cole o código logo abaixo do banner ou do seu nome, dentro de `<div align="cent
 
 ---
 
-## 📊 Cards dinâmicos
+## Cards dinâmicos
 
 Cards que puxam dados reais da sua conta e se atualizam sozinhos. Troque `SEU_USUARIO` pelo seu nome de usuário do GitHub em todos os exemplos.
 
@@ -388,7 +387,7 @@ Cole os códigos dentro de `<div align="center"> ... </div>` para centralizar. E
 
 ---
 
-## 👁️ Contadores
+## Contadores
 
 Contadores de visitas ao perfil e badges dinâmicas com números reais da sua conta. Troque `SEU_USUARIO` pelo seu nome de usuário.
 
@@ -442,7 +441,7 @@ O lugar mais comum é logo abaixo do banner, centralizado junto das badges de es
 
 ---
 
-## 🧩 Ícones de skills
+## Ícones de skills
 
 Alternativa às badges: só os logos das tecnologias, enfileirados em grade, gerados pelo [skill-icons](https://github.com/tandpfun/skill-icons). Você lista os códigos separados por vírgula no parâmetro `i`.
 
@@ -486,7 +485,7 @@ Cole o código na seção de tecnologias do README, centralizado ou alinhado à 
 
 ---
 
-## 🏆 Achievements
+## Achievements
 
 As Achievements são os selos redondos oficiais que aparecem na lateral do perfil. Não dá para colocar por código: o GitHub libera automaticamente quando você faz certas ações. Este guia cobre todas as que ainda dá para conseguir, da mais fácil para a mais difícil.
 
@@ -562,7 +561,7 @@ Assine o plano GitHub Pro.
 
 ---
 
-## 🖼️ Template oriental preto e branco
+## Template oriental preto e branco
 
 Template de perfil completo em preto e branco com inspiração oriental: banner, badges monocromáticas, projetos em destaque, tecnologias separadas por área, contato e cards de contribuições.
 
@@ -720,7 +719,7 @@ Sou **Bruno Gabriel Ribeiro dos Santos**, estudante de **Desenvolvimento de Soft
 
 ---
 
-## 🧭 Guia: como colocar tudo no perfil
+## Guia: como colocar tudo no perfil
 
 ### Passo zero: o repositório do perfil
 
@@ -792,14 +791,14 @@ Conteúdo escondido aqui.
 
 ---
 
-## 🤝 Contribuindo
+## Contribuindo
 
 Achou uma badge que falta, um template novo ou um erro? Abra uma issue ou mande um pull request. Contribuições em português são muito bem-vindas.
 
-## ⭐ Gostou?
+## Gostou?
 
 Deixe uma estrela no repositório — ajuda outras pessoas a encontrarem o kit e me motiva a adicionar mais templates e badges.
 
-## 📄 Licença
+## Licença
 
 MIT — use, copie e adapte como quiser.
