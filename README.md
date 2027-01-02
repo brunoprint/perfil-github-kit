@@ -30,6 +30,7 @@ Badges prontas para copiar, textos animados, cards dinâmicos, contadores, ícon
 - [⌨️ Textos animados](#textos-animados)
 - [🎨 Banners e divisórias](#banners-e-divisórias)
 - [📊 Cards dinâmicos](#cards-dinâmicos)
+- [📌 Cards de repositório](#cards-de-repositório)
 - [🐍 Snake das contribuições](#snake-das-contribuições)
 - [👁️ Contadores](#contadores)
 - [🧩 Ícones de skills](#ícones-de-skills)
@@ -510,6 +511,23 @@ Projeto por trás: [Platane/snk](https://github.com/Platane/snk).
 
 ---
 
+## Cards de repositório
+
+<a href="https://github.com/brunoprint/perfil-github-kit">
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=brunoprint&repo=perfil-github-kit&hide_border=true&bg_color=0d1117&title_color=ffffff&icon_color=ffffff&text_color=c9d1d9" alt="Projeto em destaque"/>
+</a>
+
+Mostre um projeto em destaque como card, com descrição, linguagem, estrelas e forks puxados automaticamente:
+
+```markdown
+<a href="https://github.com/SEU_USUARIO/NOME_DO_REPO">
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=SEU_USUARIO&repo=NOME_DO_REPO&hide_border=true&bg_color=0d1117&title_color=ffffff&icon_color=ffffff&text_color=c9d1d9" alt="Projeto em destaque"/>
+</a>
+```
+
+Dois cards lado a lado: cole um embaixo do outro sem linha em branco entre eles, dentro de `<div align="center">`.
+
+[⬆ Voltar ao acesso rápido](#acesso-rápido)
 
 ---
 
