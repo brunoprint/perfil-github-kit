@@ -28,6 +28,7 @@ Badges prontas para copiar, textos animados, cards dinâmicos, contadores, ícon
 - [🚀 Começando em 1 minuto](#começando-em-1-minuto)
 - [🏷️ Badges](#badges)
 - [⌨️ Textos animados](#textos-animados)
+- [🎨 Banners e divisórias](#banners-e-divisórias)
 - [📊 Cards dinâmicos](#cards-dinâmicos)
 - [🐍 Snake das contribuições](#snake-das-contribuições)
 - [👁️ Contadores](#contadores)
@@ -330,6 +331,39 @@ Cole o código logo abaixo do banner ou do seu nome, dentro de `<div align="cent
 [⬆ Voltar ao acesso rápido](#acesso-rápido)
 
 ---
+
+## Banners e divisórias
+
+### Banner ondulado (capsule-render)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:5838d8&height=200&section=header&text=Bruno%20Gabriel&fontSize=60&fontColor=ffffff&animation=fadeIn" alt="Banner de exemplo" width="100%"/>
+
+Banner colorido com seu nome, gerado por URL. Troque o texto, as cores e o tipo:
+
+```markdown
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:5838d8&height=200&section=header&text=Seu%20Nome&fontSize=60&fontColor=ffffff" alt="Banner" width="100%"/>
+```
+
+- `type`: `waving` (onda), `rect`, `soft`, `rounded`, `cylinder`, `slice`, `egg`, `shark`, `venom`, `speech`
+- `color`: uma cor (`color=5838d8`) ou gradiente (`color=0:000000,100:5838d8`)
+- `section=footer` inverte o banner para usar no rodapé
+- `animation=fadeIn` ou `animation=twinkling` anima o texto
+- Projeto: [capsule-render](https://github.com/kyechan99/capsule-render)
+
+### Divisória animada
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="Divisória" width="100%"/>
+
+Linha colorida animada para separar seções, no lugar do `---`:
+
+```markdown
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="Divisória" width="100%"/>
+```
+
+[⬆ Voltar ao acesso rápido](#acesso-rápido)
+
+---
+
 
 ## Cards dinâmicos
 
