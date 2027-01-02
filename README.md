@@ -734,13 +734,13 @@ O README que aparece no seu perfil mora num repositório especial, com o **mesmo
 
 | Item | Onde pegar o código | Onde colar |
 |---|---|---|
-| Badges | [Seção Badges](#badges) | Seção de tecnologias ou contato |
-| Textos animados | [Seção Textos animados](#textos-animados) | Logo abaixo do banner/nome |
-| Cards dinâmicos | [Seção Cards dinâmicos](#cards-dinâmicos) | Seção de estatísticas/contribuições |
-| Contadores | [Seção Contadores](#contadores) | Abaixo do banner, centralizado |
-| Ícones de skills | [Seção Ícones de skills](#ícones-de-skills) | Seção de tecnologias |
-| Achievements | [Seção Achievements](#achievements) | Não vai no README: são ações na conta |
-| Template completo | [Seção Template oriental preto e branco](#template-oriental-preto-e-branco) | Substitui o README inteiro |
+| Badges | [🏷️ Badges](#badges) | Seção de tecnologias ou contato |
+| Textos animados | [⌨️ Textos animados](#textos-animados) | Logo abaixo do banner/nome |
+| Cards dinâmicos | [📊 Cards dinâmicos](#cards-dinâmicos) | Seção de estatísticas/contribuições |
+| Contadores | [👁️ Contadores](#contadores) | Abaixo do banner, centralizado |
+| Ícones de skills | [🧩 Ícones de skills](#ícones-de-skills) | Seção de tecnologias |
+| Achievements | [🏆 Achievements](#achievements) | Não vai no README: são ações na conta |
+| Template completo | [🖼️ Template oriental preto e branco](#template-oriental-preto-e-branco) | Substitui o README inteiro |
 
 
 Em todos os códigos, troque `SEU_USUARIO` pelo seu nome de usuário do GitHub.
