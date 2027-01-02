@@ -33,6 +33,7 @@ Badges prontas para copiar, textos animados, cards dinâmicos, contadores, ícon
 - [📌 Cards de repositório](#cards-de-repositório)
 - [🐍 Snake das contribuições](#snake-das-contribuições)
 - [👁️ Contadores](#contadores)
+- [🎲 Cards divertidos](#cards-divertidos)
 - [🧩 Ícones de skills](#ícones-de-skills)
 - [🏆 Achievements](#achievements)
 - [🖼️ Template oriental preto e branco](#template-oriental-preto-e-branco)
@@ -584,6 +585,41 @@ O lugar mais comum é logo abaixo do banner, centralizado junto das badges de es
 [⬆ Voltar ao acesso rápido](#acesso-rápido)
 
 ---
+
+## Cards divertidos
+
+### Frase do dia
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Frase do dia"/>
+
+```markdown
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Frase do dia"/>
+```
+
+Temas: `dark`, `radical`, `merko`, `gruvbox`, `tokyonight`, `dracula`. Projeto: [github-readme-quotes](https://github.com/piyushsuthar/github-readme-quotes).
+
+### Piada de dev
+
+<img src="https://readme-jokes.vercel.app/api?theme=dark" alt="Piada de dev"/>
+
+```markdown
+<img src="https://readme-jokes.vercel.app/api?theme=dark" alt="Piada de dev"/>
+```
+
+Projeto: [readme-jokes](https://github.com/ABSphreak/readme-jokes).
+
+### Spotify tocando agora
+
+Mostra o que você está ouvindo (ou ouviu por último). Precisa conectar sua conta uma vez em [spotify-github-profile](https://github.com/kittinan/spotify-github-profile), que gera seu código pronto:
+
+```markdown
+[![Spotify](https://spotify-github-profile.kittinanx.com/api/view?uid=SEU_ID_SPOTIFY&cover_image=true&theme=default&show_offline=false&background_color=0d1117&interchange=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=SEU_ID_SPOTIFY&redirect=true)
+```
+
+[⬆ Voltar ao acesso rápido](#acesso-rápido)
+
+---
+
 
 ## Ícones de skills
 
