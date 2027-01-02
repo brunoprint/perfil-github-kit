@@ -29,6 +29,7 @@ Badges prontas para copiar, textos animados, cards dinâmicos, contadores, ícon
 - [🏷️ Badges](#badges)
 - [⌨️ Textos animados](#textos-animados)
 - [📊 Cards dinâmicos](#cards-dinâmicos)
+- [🐍 Snake das contribuições](#snake-das-contribuições)
 - [👁️ Contadores](#contadores)
 - [🧩 Ícones de skills](#ícones-de-skills)
 - [🏆 Achievements](#achievements)
@@ -392,6 +393,83 @@ Cards que puxam dados reais da sua conta e se atualizam sozinhos. Troque `SEU_US
 Cole os códigos dentro de `<div align="center"> ... </div>` para centralizar. Estatísticas + linguagens ou estatísticas + streak lado a lado, com a mesma `height`, é o arranjo mais usado.
 
 [⬆ Voltar ao acesso rápido](#acesso-rápido)
+
+---
+
+## Snake das contribuições
+
+A cobrinha que come os quadradinhos do seu gráfico de contribuições. Diferente dos cards, ela não é só colar no README: uma **GitHub Action** gera a animação todo dia e salva numa branch chamada `output`. São 3 passos, uma vez só.
+
+### Passo 1: criar a Action
+
+No repositório do seu perfil (`SEU_USUARIO/SEU_USUARIO`), clique em **Add file → Create new file**, nomeie o arquivo como `.github/workflows/snake.yml` e cole:
+
+```yaml
+name: Generate Snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *" # roda todo dia à meia-noite (UTC)
+  workflow_dispatch: # permite rodar manualmente
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Gerar snake (claro e escuro)
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Publicar na branch output
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+```
+
+Clique em **Commit changes**.
+
+> O bloco `permissions: contents: write` é obrigatório. Sem ele, a Action falha com erro de permissão (403) ao tentar criar a branch `output`.
+
+### Passo 2: rodar a Action pela primeira vez
+
+1. Abra a aba **Actions** do repositório do perfil.
+2. Clique em **Generate Snake** na lista da esquerda.
+3. Clique em **Run workflow → Run workflow**.
+4. Espere cerca de 30 segundos. Vai aparecer uma branch nova chamada `output` com os arquivos da snake.
+
+### Passo 3: mostrar no perfil
+
+Cole no seu `README.md`, trocando `SEU_USUARIO` pelo seu usuário. Essa versão troca sozinha entre claro e escuro conforme o tema de quem visita:
+
+```markdown
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/github-contribution-grid-snake.svg"/>
+  <img alt="Snake comendo minhas contribuições" src="https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/github-contribution-grid-snake.svg"/>
+</picture>
+```
+
+Pronto: a Action atualiza a animação todo dia sozinha, sem você mexer em nada.
+
+> A imagem aparece quebrada até a Action rodar a primeira vez — é normal. Se continuar quebrada depois, confira se a branch `output` existe e se o usuário na URL está certo.
+
+Projeto por trás: [Platane/snk](https://github.com/Platane/snk).
+
+[⬆ Voltar ao acesso rápido](#acesso-rápido)
+
+---
+
 
 ---
 
