@@ -38,6 +38,8 @@ Badges prontas para copiar, textos animados, cards dinâmicos, contadores, ícon
 - [🏆 Achievements](#achievements)
 - [🖼️ Template oriental preto e branco](#template-oriental-preto-e-branco)
 - [🧭 Guia: como colocar tudo no perfil](#guia-como-colocar-tudo-no-perfil)
+- [❓ FAQ](#faq-problemas-comuns)
+- [✅ Checklist](#checklist-de-perfil-profissional)
 - [🤝 Contribuindo](#contribuindo)
 ---
 
@@ -964,6 +966,51 @@ Conteúdo escondido aqui.
 [⬆ Voltar ao acesso rápido](#acesso-rápido)
 
 ---
+
+## FAQ: problemas comuns
+
+**A imagem do card não aparece / aparece quebrada.**
+Quase sempre é o serviço do card fora do ar, não seu código. Cole a URL da imagem direto no navegador: se não abrir lá, o serviço caiu. Esses cards gratuitos pausam de vez em quando por limite de uso — espere ou troque pelo espelho indicado na seção do card.
+
+**O link do índice não pula para a seção.**
+Emoji no título quebra a âncora que o GitHub gera. Tire o emoji do título (pode manter no texto do link) e confira se o link não tem hífen sobrando: `#acesso-rápido`, não `#-acesso-rápido`.
+
+**A tabela do meu perfil tem bordas que não consigo tirar.**
+Não dá para tirar: o GitHub força a borda das tabelas. Para layout sem borda, use imagem flutuante com `align="left"` ou `align="right"` e feche com `<br clear="left"/>`.
+
+**O texto quebrou em volta da imagem flutuante de um jeito estranho.**
+A imagem está mais alta que o texto ao lado. Diminua a largura dela (`width`) ou coloque `<br clear="left"/>` antes da lista para ela começar abaixo da imagem.
+
+**No VS Code os cards não carregam, mas no GitHub sim.**
+O preview do VS Code bloqueia imagem externa por segurança. Teste no Preview do editor do GitHub ou abrindo a URL no navegador.
+
+**A snake aparece quebrada.**
+Ela só existe depois que a GitHub Action roda a primeira vez e cria a branch `output`. Rode manualmente em Actions → Generate Snake → Run workflow e confira o usuário na URL.
+
+**Meu perfil fica feio no celular.**
+Evite tabelas largas e imagens lado a lado sem `width`. Use `width="100%"` nos banners e gráficos, e teste abrindo seu perfil no app do GitHub.
+
+[⬆ Voltar ao acesso rápido](#acesso-rápido)
+
+---
+
+## Checklist de perfil profissional
+
+O README é só metade. Antes de divulgar o perfil, confira:
+
+- [ ] **Foto** nítida, de rosto, com fundo limpo
+- [ ] **Bio** curta: o que você faz + onde estuda/trabalha + stack principal
+- [ ] **Localização e empresa/faculdade** preenchidos na barra lateral
+- [ ] **Site** apontando para LinkedIn ou portfólio
+- [ ] **Repositórios fixados (pin)** com seus melhores projetos — até 6
+- [ ] **Descrição e topics** em cada repositório fixado
+- [ ] **README em cada projeto** explicando o que é, como rodar e com print
+- [ ] Nada no perfil que você não saiba explicar numa entrevista
+
+[⬆ Voltar ao acesso rápido](#acesso-rápido)
+
+---
+
 
 ## Contribuindo
 
