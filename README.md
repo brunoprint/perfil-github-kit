@@ -336,18 +336,18 @@ Cards que puxam dados reais da sua conta e se atualizam sozinhos. Troque `SEU_US
 
 ### Estatísticas gerais
 
-<img src="https://github-readme-stats.vercel.app/api?username=brunoprint&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&icon_color=ffffff&text_color=c9d1d9&ring_color=ffffff" alt="Estatísticas" height="165"/>
+<img src="https://github-stats-extended.vercel.app/api?username=brunoprint&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&icon_color=ffffff&text_color=c9d1d9&ring_color=ffffff" alt="Estatísticas" height="165"/>
 
 ```markdown
-<img src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&icon_color=ffffff&text_color=c9d1d9&ring_color=ffffff" alt="Estatísticas" height="165"/>
+<img src="https://github-stats-extended.vercel.app/api?username=SEU_USUARIO&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&icon_color=ffffff&text_color=c9d1d9&ring_color=ffffff" alt="Estatísticas" height="165"/>
 ```
 
 ### Linguagens mais usadas
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=brunoprint&layout=compact&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9" alt="Linguagens mais usadas" height="165"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=brunoprint&layout=compact&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9" alt="Linguagens mais usadas" height="165"/>
 
 ```markdown
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9" alt="Linguagens mais usadas" height="165"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9" alt="Linguagens mais usadas" height="165"/>
 ```
 
 ### Sequência de contribuições (streak)
@@ -360,24 +360,24 @@ Cards que puxam dados reais da sua conta e se atualizam sozinhos. Troque `SEU_US
 
 ### Gráfico de atividade (últimos 31 dias)
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=brunoprint&theme=github-dark&hide_border=true&bg_color=0d1117&color=ffffff&line=ffffff&point=ffffff&area=true&area_color=30363d&title_color=ffffff" alt="Gráfico de contribuições" width="100%"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=brunoprint&theme=github-dark&hide_border=true&bg_color=0d1117&color=ffffff&line=ffffff&point=ffffff&area=true&area_color=30363d&title_color=ffffff" alt="Gráfico de contribuições" width="100%"/>
 
 ```markdown
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SEU_USUARIO&theme=github-dark&hide_border=true&bg_color=0d1117&color=ffffff&line=ffffff&point=ffffff&area=true&area_color=30363d&title_color=ffffff" alt="Gráfico de contribuições" width="100%"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=SEU_USUARIO&theme=github-dark&hide_border=true&bg_color=0d1117&color=ffffff&line=ffffff&point=ffffff&area=true&area_color=30363d&title_color=ffffff" alt="Gráfico de contribuições" width="100%"/>
 ```
 
 ### Troféus
 
-<img src="https://github-profile-trophy.vercel.app/?username=brunoprint&theme=darkhub&no-frame=true&no-bg=true&column=7" alt="Troféus"/>
+<img src="https://github-trophies.vercel.app/?username=brunoprint&theme=darkhub&no-frame=true&no-bg=true&column=7" alt="Troféus"/>
 
 ```markdown
-<img src="https://github-profile-trophy.vercel.app/?username=SEU_USUARIO&theme=darkhub&no-frame=true&no-bg=true&column=7" alt="Troféus"/>
+<img src="https://github-trophies.vercel.app/?username=SEU_USUARIO&theme=darkhub&no-frame=true&no-bg=true&column=7" alt="Troféus"/>
 ```
 
 ### Card de repositório em destaque
 
 ```markdown
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=SEU_USUARIO&repo=NOME_DO_REPO&hide_border=true&bg_color=0d1117&title_color=ffffff&icon_color=ffffff&text_color=c9d1d9" alt="Repositório em destaque"/>
+<img src="https://github-stats-extended.vercel.app/api/pin/?username=SEU_USUARIO&repo=NOME_DO_REPO&hide_border=true&bg_color=0d1117&title_color=ffffff&icon_color=ffffff&text_color=c9d1d9" alt="Repositório em destaque"/>
 ```
 
 ### Personalização
@@ -702,12 +702,12 @@ Sou **Seu Nome Completo**, estudante de **Seu Curso** na **Sua Faculdade** desde
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&icon_color=ffffff&text_color=c9d1d9&ring_color=ffffff" alt="Estatísticas do GitHub de SEU_USUARIO" height="165"/>
+<img src="https://github-stats-extended.vercel.app/api?username=SEU_USUARIO&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&icon_color=ffffff&text_color=c9d1d9&ring_color=ffffff" alt="Estatísticas do GitHub de SEU_USUARIO" height="165"/>
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=SEU_USUARIO&hide_border=true&background=0d1117&stroke=30363d&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="Sequência de contribuições de SEU_USUARIO" height="165"/>
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SEU_USUARIO&theme=github-dark&hide_border=true&bg_color=0d1117&color=ffffff&line=ffffff&point=ffffff&area=true&area_color=30363d&title_color=ffffff&custom_title=Contribui%C3%A7%C3%B5es%20nos%20%C3%BAltimos%2031%20dias" alt="Gráfico de contribuições de SEU_USUARIO" width="100%"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=SEU_USUARIO&theme=github-dark&hide_border=true&bg_color=0d1117&color=ffffff&line=ffffff&point=ffffff&area=true&area_color=30363d&title_color=ffffff&custom_title=Contribui%C3%A7%C3%B5es%20nos%20%C3%BAltimos%2031%20dias" alt="Gráfico de contribuições de SEU_USUARIO" width="100%"/>
 
 <sub>Eixo vertical: número de contribuições por dia · Eixo horizontal: dias do período</sub>
 
