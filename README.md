@@ -399,9 +399,9 @@ Cole os códigos dentro de `<div align="center"> ... </div>` para centralizar. E
 ## Snake das contribuições
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/brunoprint/brunoprint/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/brunoprint/brunoprint/output/github-contribution-grid-snake.svg"/>
-  <img alt="Snake comendo minhas contribuições" src="https://raw.githubusercontent.com/brunoprint/brunoprint/output/github-contribution-grid-snake.svg"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/brunoprint/perfil-github-kit/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/brunoprint/perfil-github-kit/output/github-contribution-grid-snake.svg">
+  <img alt="Snake das contribuições" src="https://raw.githubusercontent.com/brunoprint/perfil-github-kit/output/github-contribution-grid-snake.svg">
 </picture>
 
 A cobrinha que come os quadradinhos do seu gráfico de contribuições. Diferente dos cards, ela não é só colar no README: uma **GitHub Action** gera a animação todo dia e salva numa branch chamada `output`. São 3 passos, uma vez só.
